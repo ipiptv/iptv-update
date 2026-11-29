@@ -1,7 +1,7 @@
 {
-  "versionCode": 8,
-  "versionName": "1.7",
-  "apkUrl": "https://testingcf.jsdelivr.net/gh/ipiptv/iptv-update@main/update/tv-mini/%E7%9C%8B%E7%94%B5%E8%A7%86-mini-%E8%BD%BB%E9%87%8F%E7%89%88-v1.7.apk",
-  "note": "v1.7：启动只等第一个可用源，拉到就立刻出频道，不再等全部源；源超时连接20秒、读取60秒。",
+  "versionCode": 9,
+  "versionName": "1.8",
+  "apkUrl": "https://testingcf.jsdelivr.net/gh/ipiptv/iptv-update@main/update/tv-mini/%E7%9C%8B%E7%94%B5%E8%A7%86-mini-%E8%BD%BB%E9%87%8F%E7%89%88-v1.8.apk",
+  "note": "v1.8：源列表强制只保留 Gitee 酒店源一个，启动忽略旧的多个源；拉取完成即出频道。",
   "isForce": true
 }
