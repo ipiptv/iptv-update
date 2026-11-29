@@ -1,7 +1,7 @@
 {
   "versionCode": 9,
   "versionName": "1.8",
-  "apkUrl": "https://testingcf.jsdelivr.net/gh/ipiptv/iptv-update@main/update/tv-mini/%E7%9C%8B%E7%94%B5%E8%A7%86-mini-%E8%BD%BB%E9%87%8F%E7%89%88-v1.8.apk",
+  "apkUrl": "https://gh-proxy.com/raw.githubusercontent.com/ipiptv/iptv-update/main/update/tv-mini/%E7%9C%8B%E7%94%B5%E8%A7%86-mini-%E8%BD%BB%E9%87%8F%E7%89%88-v1.8.apk",
   "note": "v1.8：源列表强制只保留 Gitee 酒店源一个，启动忽略旧的多个源；拉取完成即出频道。",
   "isForce": true
 }
