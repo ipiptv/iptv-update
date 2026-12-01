@@ -1,7 +1,7 @@
 {
-  "versionCode": 17,
-  "versionName": "2.5",
-  "apkUrl": "https://gcore.jsdelivr.net/gh/ipiptv/iptv-update@main/update/tv-mini2/%E7%9C%8B%E7%94%B5%E8%A7%86MINI2-v2.5.apk",
-  "note": "v2.5：设置里新增「源管理」，可列出/切换/删除已添加的源；扫码添加后自动切到新源；修复保存后源不落盘的问题。",
+  "versionCode": 19,
+  "versionName": "2.7",
+  "apkUrl": "https://gcore.jsdelivr.net/gh/ipiptv/iptv-update@main/update/tv-mini2/%E7%9C%8B%E7%94%B5%E8%A7%86MINI2-v2.7.apk",
+  "note": "v2.7：设置只剩「源管理」一项，里面直接带二维码扫码加源，加完当场刷到列表；频道列表只按当前选中的源加载。",
   "isForce": false
 }
