@@ -1,7 +1,7 @@
 {
-  "versionCode": 21,
-  "versionName": "2.9",
-  "apkUrl": "https://gcore.jsdelivr.net/gh/ipiptv/iptv-update@main/update/tv-mini2/%E7%9C%8B%E7%94%B5%E8%A7%86MINI2-v2.9.apk",
-  "note": "v2.9：多个源启用时由本地合并服务合成一份播单，App 只抓一个地址，避免某个源抓取失败被静默丢掉；第二个起的源频道名会带「源名·」前缀，方便区分。",
+  "versionCode": 23,
+  "versionName": "2.11",
+  "apkUrl": "https://gcore.jsdelivr.net/gh/ipiptv/iptv-update@main/update/tv-mini2/%E7%9C%8B%E7%94%B5%E8%A7%86MINI2-v2.11.apk",
+  "note": "v2.11：设置里恢复「检测更新」，和「源管理器」都收成四字；检测更新直接拉云端 version.json，有新版弹升级，无新版提示已是最新。",
   "isForce": false
 }
