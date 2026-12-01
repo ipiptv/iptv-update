@@ -1,7 +1,7 @@
 {
-  "versionCode": 23,
-  "versionName": "2.11",
-  "apkUrl": "https://gcore.jsdelivr.net/gh/ipiptv/iptv-update@main/update/tv-mini2/%E7%9C%8B%E7%94%B5%E8%A7%86MINI2-v2.11.apk",
-  "note": "v2.11：设置里恢复「检测更新」，和「源管理器」都收成四字；检测更新直接拉云端 version.json，有新版弹升级，无新版提示已是最新。",
+  "versionCode": 24,
+  "versionName": "2.12",
+  "apkUrl": "https://gcore.jsdelivr.net/gh/ipiptv/iptv-update@main/update/tv-mini2/%E7%9C%8B%E7%94%B5%E8%A7%86MINI2-v2.12.apk",
+  "note": "v2.12：合并播单不再给频道名加源名前缀，官源分组改名「官网央视 / 官网卫视」，组内就是纯台名。",
   "isForce": false
 }
