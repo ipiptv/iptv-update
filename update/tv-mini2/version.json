@@ -1,7 +1,7 @@
 {
-  "versionCode": 13,
-  "versionName": "2.1",
-  "apkUrl": "https://gcore.jsdelivr.net/gh/ipiptv/iptv-update@main/update/tv-mini2/%E7%9C%8B%E7%94%B5%E8%A7%86MINI2-v2.1.apk",
-  "note": "v2.1：扫码添加源修复（手机保存后立即回显、源直接写入配置）；检查更新指向 MINI2 自己的通道。",
+  "versionCode": 17,
+  "versionName": "2.5",
+  "apkUrl": "https://gcore.jsdelivr.net/gh/ipiptv/iptv-update@main/update/tv-mini2/%E7%9C%8B%E7%94%B5%E8%A7%86MINI2-v2.5.apk",
+  "note": "v2.5：设置里新增「源管理」，可列出/切换/删除已添加的源；扫码添加后自动切到新源；修复保存后源不落盘的问题。",
   "isForce": false
 }
