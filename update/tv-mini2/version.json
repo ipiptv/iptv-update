@@ -1,7 +1,7 @@
 {
-  "versionCode": 691,
-  "versionName": "2.9.691",
-  "apkUrl": "https://gh-proxy.com/raw.githubusercontent.com/ipiptv/iptv-update/main/update/tv-mini2/tv-mini2-2.9.691.apk",
-  "note": "v2.9.691：1.修复节目单不显示（二级菜单正在播放/下一个、三级节目单、底部状态栏恢复）；2.频道名4字以内原样显示，超4字去掉“卫视”后缀，仍超再截4字，字号固定不再抖动；3.频道列表加宽，长名字不再被省略号截断。",
+  "versionCode": 692,
+  "versionName": "2.9.692",
+  "apkUrl": "https://gh-proxy.com/raw.githubusercontent.com/ipiptv/iptv-update/main/update/tv-mini2/tv-mini2-2.9.692.apk",
+  "note": "v2.9.692：1.频道列宽改为按本组最长频道名计算（不再按85分位忽略长名），余量与上限放宽，CGTN俄语/CCTVnews 等长名不再被截；2.列宽按屏幕像素比例计算，1080P与4K比例一致；3.收藏星标★改独立控件不再被省略号吃掉；4.收藏空态改一行小字“♥ 长按 OK 收藏频道”；5.“我的收藏”分组名补红❤。",
   "isForce": false
 }
