@@ -1,7 +1,7 @@
 {
-  "versionCode": 694,
-  "versionName": "2.9.694",
-  "apkUrl": "https://gh-proxy.com/raw.githubusercontent.com/ipiptv/iptv-update/main/update/tv-mini2/tv-mini2-2.9.694.apk",
-  "note": "v2.9.694：1.“我的收藏”列表宽度改为按所属央视频道的频道名计算，收藏为空或只有一两个频道时不再忽宽忽窄；2.频道名一次成型，上下滑动切台时不再先闪“卫视”二字再变简称；3.隐藏源里末尾的“更新时间”伪频道，其时间改为设置面板底部提示行上方的一行小字显示。",
+  "versionCode": 695,
+  "versionName": "2.9.695",
+  "apkUrl": "https://gh-proxy.com/raw.githubusercontent.com/ipiptv/iptv-update/main/update/tv-mini2/tv-mini2-2.9.695.apk",
+  "note": "v2.9.695：1.修复三级节目单所有频道都显示同一个频道节目表的问题，现在按所选频道显示；2.设置面板底部“更新时间”字号加大、颜色提亮，看得更清楚。",
   "isForce": false
 }
