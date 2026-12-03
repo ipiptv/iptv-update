@@ -1,7 +1,7 @@
 {
-  "versionCode": 693,
-  "versionName": "2.9.693",
-  "apkUrl": "https://gh-proxy.com/raw.githubusercontent.com/ipiptv/iptv-update/main/update/tv-mini2/tv-mini2-2.9.693.apk",
-  "note": "v2.9.693：1.节目单同一时间只下载一次，失败可重试，跨天自动刷新；2.补齐 Android 9 收藏星标与序号布局，空收藏提示完整显示；3.台标内存缓存修正为 8MB，磁盘读取和下载改后台执行，同图下载去重，失败冷却 5 分钟；4.优化台标解码与连接释放，减少卡顿和内存占用。",
+  "versionCode": 694,
+  "versionName": "2.9.694",
+  "apkUrl": "https://gh-proxy.com/raw.githubusercontent.com/ipiptv/iptv-update/main/update/tv-mini2/tv-mini2-2.9.694.apk",
+  "note": "v2.9.694：1.“我的收藏”列表宽度改为按所属央视频道的频道名计算，收藏为空或只有一两个频道时不再忽宽忽窄；2.频道名一次成型，上下滑动切台时不再先闪“卫视”二字再变简称；3.隐藏源里末尾的“更新时间”伪频道，其时间改为设置面板底部提示行上方的一行小字显示。",
   "isForce": false
 }
