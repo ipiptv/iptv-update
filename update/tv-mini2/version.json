@@ -1,7 +1,7 @@
 {
-  "versionCode": 690,
-  "versionName": "2.9.690",
-  "apkUrl": "https://gcore.jsdelivr.net/gh/ipiptv/iptv-update@main/update/tv-mini2/%E7%9C%8B%E7%94%B5%E8%A7%86MINI2-v2.9.690.apk",
-  "note": "v2.9.690：1.修复节目单不显示（二级菜单正在播放/下一个、三级节目单、底部状态栏恢复）；2.频道名4字以内原样显示，超过4字的长名去掉“卫视”压到4字（山东教育/广东南方/福建海峡），字号固定不再抖动；3.列表磨砂圆角视觉优化。",
+  "versionCode": 691,
+  "versionName": "2.9.691",
+  "apkUrl": "https://gcore.jsdelivr.net/gh/ipiptv/iptv-update@main/update/tv-mini2/%E7%9C%8B%E7%94%B5%E8%A7%86MINI2-v2.9.691.apk",
+  "note": "v2.9.691：1.修复节目单不显示（二级菜单正在播放/下一个、三级节目单、底部状态栏恢复）；2.频道名4字以内原样显示，超4字去掉“卫视”后缀，仍超再截4字，字号固定不再抖动；3.频道列表加宽，长名字不再被省略号截断。",
   "isForce": false
 }
