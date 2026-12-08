@@ -1,7 +1,7 @@
 {
-  "versionCode": 695,
-  "versionName": "2.9.695",
-  "apkUrl": "https://gh-proxy.com/raw.githubusercontent.com/ipiptv/iptv-update/main/update/tv-mini2/tv-mini2-2.9.695.apk",
-  "note": "v2.9.695：1.修复三级节目单所有频道都显示同一个频道节目表的问题，现在按所选频道显示；2.设置面板底部“更新时间”字号加大、颜色提亮，看得更清楚。",
+  "versionCode": 700,
+  "versionName": "2.9.700",
+  "apkUrl": "https://gh-proxy.com/raw.githubusercontent.com/ipiptv/iptv-update/main/update/tv-mini2/tv-mini2-2.9.700.apk",
+  "note": "v2.9.700：回滚到系统播放器版本（不带IJK内核），自定义源频道名保持去前缀。如需播放FLV源或ac3频道，请用带IJK的包。",
   "isForce": false
 }
