@@ -1,7 +1,7 @@
 {
-  "versionCode": 700,
-  "versionName": "2.9.700",
-  "apkUrl": "https://gh-proxy.com/raw.githubusercontent.com/ipiptv/iptv-update/main/update/tv-mini2/tv-mini2-2.9.700.apk",
-  "note": "v2.9.700：回滚到系统播放器版本（不带IJK内核），自定义源频道名保持去前缀。如需播放FLV源或ac3频道，请用带IJK的包。",
+  "versionCode": 701,
+  "versionName": "2.9.701",
+  "apkUrl": "https://gh-proxy.com/raw.githubusercontent.com/ipiptv/iptv-update/main/update/tv-mini2/tv-mini2-2.9.701-linesel.apk",
+  "note": "设置页首项新增「线路选择」：列出当前频道全部播放线路，可上下选、OK 切换",
   "isForce": false
 }
