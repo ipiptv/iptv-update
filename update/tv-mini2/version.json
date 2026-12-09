@@ -1,7 +1,7 @@
 {
-  "versionCode": 701,
-  "versionName": "2.9.701",
-  "apkUrl": "https://gh-proxy.com/raw.githubusercontent.com/ipiptv/iptv-update/main/update/tv-mini2/tv-mini2-2.9.701-linesel.apk",
-  "note": "设置页首项新增「线路选择」：列出当前频道全部播放线路，可上下选、OK 切换",
+  "versionCode": 702,
+  "versionName": "2.9.702",
+  "apkUrl": "https://gh-proxy.com/raw.githubusercontent.com/ipiptv/iptv-update/main/update/tv-mini2/tv-mini2-2.9.702-linesel.apk",
+  "note": "设置页首项「线路选择」改为二级菜单：点进去列出全部线路（1、2、3…每行一个数字），上下选中即切换并回到播放，返回键回设置页",
   "isForce": false
 }
