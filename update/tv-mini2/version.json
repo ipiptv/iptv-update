@@ -4,8 +4,4 @@
   "apkUrl": "https://gh-proxy.com/raw.githubusercontent.com/ipiptv/iptv-update/main/update/tv-mini2/tv-mini2-2.9.703-popup.apk",
   "note": "1) 设置页改成灵动悬浮窗：不贴边的圆角玻璃卡片，开合带滑入+缩放动效，选中行圆角高亮；2) 线路选择二级菜单真正生效：选中某条线路按 OK 立即切换并收起面板回到播放；3) 换源时右下角源号实时更新；4) 切源期间底部状态栏常驻，直到新源真正出画面才自动隐藏",
   "isForce": false
-}EOF
-cd ~/git/iptv-update && git add -A && GIT_SSH_COMMAND="ssh -i ~/.ssh/id_ed25519 -o BatchMode=yes" git commit -m "tv-mini2 2.9.703: popup settings UI + working line switch + live source badge + persistent status bar" -q && GIT_SSH_COMMAND="ssh -i ~/.ssh/id_ed25519 -o BatchMode=yes" git push origin HEAD:main 2>&1 | tail -3; git log --oneline -1
-__agent_infra_status=$?
-pwd > '/Users/fhhghh/Library/Application Support/Doubao/Default/agent_infra/to/lr_27cf0998d79dcf3f/non_interactive_cwd_b2091dcd-1e9b-48c6-92d8-6651a3748d85.txt'
-exit "$__agent_infra_status"
+}
