@@ -1,7 +1,7 @@
 {
-  "versionCode": 708,
-  "versionName": "2.9.708",
-  "apkUrl": "https://gh-proxy.com/raw.githubusercontent.com/ipiptv/iptv-update/main/update/tv-mini2/tv-mini2-2.9.708.apk",
-  "note": "1) 左右键改成抽屉式逐级：左键进入下一层，右键退上一层，在一级菜单再按右键直接收起面板；2) 「线路选择」列表全部渲染不再只显示几行，上下移动时列表自动跟随光标滚动，滚到顶部再按上键跳到末尾、滚到底部再按下键跳回开头，循环不停；3) 修复检测更新「下载完成后不弹安装」：下载完直接在界面线程拉起安装器，不用再点一次检测更新才出现安装入口。",
+  "versionCode": 709,
+  "versionName": "2.9.709",
+  "apkUrl": "https://gh-proxy.com/raw.githubusercontent.com/ipiptv/iptv-update/main/update/tv-mini2/tv-mini2-2.9.709.apk",
+  "note": "测试更新链路",
   "isForce": false
 }
