@@ -1,7 +1,7 @@
 {
-  "versionCode": 712,
-  "versionName": "2.9.712",
-  "apkUrl": "https://gh-proxy.com/raw.githubusercontent.com/ipiptv/iptv-update/main/update/tv-mini2/tv-mini2-2.9.712.apk",
-  "note": "1) 修复「线路选择」：以前不管选第几条都会播最后一条、频道也不对（线路序号上下限判断写反了）。现在进入线路页停在当前播放的那条，上下能正常移动，选「线路 N」就播这个频道第 N 条源；2) 修复「分类设置」：隐藏分组后文字上没有横线提示（删除线判断条件写反）。现在按 OK 隐藏该组，文字会带删除线，再按 OK 取消恢复；3) 提醒：如果被选中的那条线路源本身连不上，仍会按「超时换源」自动切到能播的线路。",
+  "versionCode": 713,
+  "versionName": "2.9.713",
+  "apkUrl": "https://gh-proxy.com/raw.githubusercontent.com/ipiptv/iptv-update/main/update/tv-mini2/tv-mini2-2.9.713.apk",
+  "note": "1) 设置面板一级就能看到当前值：「线路选择」直接显示「线路 3」这样的当前线路，「超时换源」直接显示「12s」这样的当前秒数，不用再点进二级菜单才知道；2) 修复播放失败自动换到下一源后，屏幕底部「源 N/M」不跟着更新（数字还停在旧的）——现在任何换源（手动或自动救场）都会立刻刷新；3) 「超时换源」的秒数改为直接读取已保存的设置，避免刚开机时一级菜单显示 0s。",
   "isForce": false
 }
