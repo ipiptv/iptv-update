@@ -1,7 +1,7 @@
 {
-  "versionCode": 709,
-  "versionName": "2.9.709",
-  "apkUrl": "https://gh-proxy.com/raw.githubusercontent.com/ipiptv/iptv-update/main/update/tv-mini2/tv-mini2-2.9.709.apk",
-  "note": "1) 修复严重串线：一级菜单「线路选择／超时换源／分类设置」按 OK 会误触发「正在检查更新」，现已各归各位——线路选择进线路列表、超时换源进秒数列表、分类设置进分组列表；2) 「源管理器」按 OK 现在能真正打开源管理界面（可勾选启用／删除源、手机扫码加源）；3) 「检测更新」单独走检查更新，不再和别的菜单混在一起，左栏也不再残留上一个页面的内容；4) 二级菜单（线路／秒数／分组）选中后按 OK 都恢复正常生效：换线路、保存超时秒数、显示／隐藏分组。",
+  "versionCode": 710,
+  "versionName": "2.9.710",
+  "apkUrl": "https://gh-proxy.com/raw.githubusercontent.com/ipiptv/iptv-update/main/update/tv-mini2/tv-mini2-2.9.710.apk",
+  "note": "1) 修复更新安装报错「No virtual method post」：拉起安装器那一行的 Runnable 类型写错，下载完成后会抛错、提示更新失败，现在下载完直接拉起系统安装器；2) 延续 709 的菜单修复：一级「线路选择／超时换源／分类设置」按 OK 各进各的二级，「源管理器」能打开源管理界面，「检测更新」单独走检查；3) 二级菜单（线路／秒数／分组）选中后按 OK 正常生效。",
   "isForce": false
 }
