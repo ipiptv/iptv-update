@@ -1,7 +1,7 @@
 {
-  "versionCode": 713,
-  "versionName": "2.9.713",
-  "apkUrl": "https://gh-proxy.com/raw.githubusercontent.com/ipiptv/iptv-update/main/update/tv-mini2/tv-mini2-2.9.713.apk",
-  "note": "1) 设置面板一级就能看到当前值：「线路选择」直接显示「线路 3」这样的当前线路，「超时换源」直接显示「12s」这样的当前秒数，不用再点进二级菜单才知道；2) 修复播放失败自动换到下一源后，屏幕底部「源 N/M」不跟着更新（数字还停在旧的）——现在任何换源（手动或自动救场）都会立刻刷新；3) 「超时换源」的秒数改为直接读取已保存的设置，避免刚开机时一级菜单显示 0s。",
+  "versionCode": 714,
+  "versionName": "2.9.714",
+  "apkUrl": "https://gh-proxy.com/raw.githubusercontent.com/ipiptv/iptv-update/main/update/tv-mini2/tv-mini2-2.9.714.apk",
+  "note": "1) 设置面板一级项下方加了灰色小字副标题（和左侧频道列表「正在播放 …」同样的两行样式）：线路选择下面是「当前 线路 N」，超时换源下面是「当前 10s」，标题本身不加长、不拼接；2) 在二级菜单换了线路或改了超时秒数，回一级或重开面板都会显示最新值；3) 修复播放失败自动换源后底部「源 N/M」不跟着更新，现在手动、自动、救场换源都会立即刷新。",
   "isForce": false
 }
