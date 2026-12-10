@@ -1,7 +1,7 @@
 {
-  "versionCode": 703,
-  "versionName": "2.9.703",
-  "apkUrl": "https://gh-proxy.com/raw.githubusercontent.com/ipiptv/iptv-update/main/update/tv-mini2/tv-mini2-2.9.703-popup.apk",
-  "note": "1) 设置页改成灵动悬浮窗：不贴边的圆角玻璃卡片，开合带滑入+缩放动效，选中行圆角高亮；2) 线路选择二级菜单真正生效：选中某条线路按 OK 立即切换并收起面板回到播放；3) 换源时右下角源号实时更新；4) 切源期间底部状态栏常驻，直到新源真正出画面才自动隐藏",
+  "versionCode": 704,
+  "versionName": "2.9.704",
+  "apkUrl": "https://gh-proxy.com/raw.githubusercontent.com/ipiptv/iptv-update/main/update/tv-mini2/tv-mini2-2.9.704.apk",
+  "note": "1) 设置页改成左右级联双栏：右侧常驻五项（线路选择/播放设置/分类设置/源管理器/检测更新），选中项的二级面板在左侧并实时跟随切换，两栏等高无缝拼接成一整块玻璃卡片；2) 新增「播放设置」：超时秒数可选 5/8/10/12/15（默认 8 秒），超过该秒数仍未出画面就自动换下一条线路，换到最后一条仍失败就停住并提示，不再来回循环；3) 新增「分类设置」：按组逐行列出当前源的分组，按 OK 整组隐藏/再按一次恢复，隐藏行显示为删除线横杠，主频道列表同步过滤，隐藏状态本地保存；4) 二级列表（线路数字/秒数/组名）逐行水平居中、整块垂直居中；5) 返回键在任意层级一次关掉整个面板回到播放",
   "isForce": false
 }
