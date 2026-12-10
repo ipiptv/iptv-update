@@ -1,7 +1,7 @@
 {
-  "versionCode": 707,
-  "versionName": "2.9.707",
-  "apkUrl": "https://gh-proxy.com/raw.githubusercontent.com/ipiptv/iptv-update/main/update/tv-mini2/tv-mini2-2.9.707.apk",
-  "note": "1) 修复「线路选择」「超时换源」二级里按 OK 选中后不生效的问题：选中即切到该源/写入超时值，面板随即关闭；2) 焦点规则统一（左右两栏一致）：焦点所在那一栏的选中项显示蓝底圆角高亮块＋白字，另一栏对应的那一项只显示纯亮蓝字、没有底块也没有描边，两侧文字都居中，取消整体调暗；3) 「线路选择」进入二级时默认把光标停在当前正在播放的那个源上；4) 线路很多时列表自动跟随光标滚动，选中项始终在可见区域内；5) 左右键可在左侧二级和右侧一级之间来回切换，返回键一次即关闭面板",
+  "versionCode": 708,
+  "versionName": "2.9.708",
+  "apkUrl": "https://gh-proxy.com/raw.githubusercontent.com/ipiptv/iptv-update/main/update/tv-mini2/tv-mini2-2.9.708.apk",
+  "note": "1) 左右键改成抽屉式逐级：左键进入下一层，右键退上一层，在一级菜单再按右键直接收起面板；2) 「线路选择」列表全部渲染不再只显示几行，上下移动时列表自动跟随光标滚动，滚到顶部再按上键跳到末尾、滚到底部再按下键跳回开头，循环不停；3) 修复检测更新「下载完成后不弹安装」：下载完直接在界面线程拉起安装器，不用再点一次检测更新才出现安装入口。",
   "isForce": false
 }
