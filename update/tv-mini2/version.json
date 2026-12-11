@@ -1,7 +1,7 @@
 {
-  "versionCode": 716,
-  "versionName": "2.9.716",
-  "apkUrl": "https://gh-proxy.com/raw.githubusercontent.com/ipiptv/iptv-update/main/update/tv-mini2/tv-mini2-2.9.716.apk",
-  "note": "1) 修复上一版安装包签名缺失、提示「应用未安装」装不上的问题，这一版签名已校验通过；2) 保留启动提速改动：起播提前、上次播放地址直连生效、自动补浏览器 UA、启动首播跳过线路探测；3) 装不上这一版的话，直接在电视上用U盘装即可。",
+  "versionCode": 718,
+  "versionName": "2.9.718",
+  "apkUrl": "https://gh-proxy.com/raw.githubusercontent.com/ipiptv/iptv-update/main/update/tv-mini2/tv-mini2-2.9.718.apk",
+  "note": "1) 修复设置面板点击「超时换源/分类设置/源管理器」却跳到检测更新的问题：五项改为按项目本身分发，不再按行号判断；2) 打开设置时高亮与当前项强制对齐，避免错位；3) 面板列表构建加了兜底，取不到当前频道时也不会露出半成品列表；4) 源管理器能正常打开源列表和扫码二维码；5) 仍保留 717 的 Exo 播放内核，起播更快。",
   "isForce": false
 }
