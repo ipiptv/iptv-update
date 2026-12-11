@@ -1,7 +1,7 @@
 {
-  "versionCode": 718,
-  "versionName": "2.9.718",
-  "apkUrl": "https://gh-proxy.com/raw.githubusercontent.com/ipiptv/iptv-update/main/update/tv-mini2/tv-mini2-2.9.718.apk",
-  "note": "1) 修复设置面板点击「超时换源/分类设置/源管理器」却跳到检测更新的问题：五项改为按项目本身分发，不再按行号判断；2) 打开设置时高亮与当前项强制对齐，避免错位；3) 面板列表构建加了兜底，取不到当前频道时也不会露出半成品列表；4) 源管理器能正常打开源列表和扫码二维码；5) 仍保留 717 的 Exo 播放内核，起播更快。",
+  "versionCode": 719,
+  "versionName": "2.9.719",
+  "apkUrl": "https://gh-proxy.com/raw.githubusercontent.com/ipiptv/iptv-update/main/update/tv-mini2/tv-mini2-2.9.719.apk",
+  "note": "设置面板修复补全：\n1 修复按 OK 无法进入二级（线路选择/超时换源/分类设置进不去）的问题；\n2 位置分发改为按条目类型识别，不再依赖行号，避免点哪都跳同一页；\n3 打开设置时自动对齐到首行并回到顶部；\n4 列表构建异常时自动兜底为标准 5 项，不会停在半成品；\n5 线路选择切换后立即换源生效；超时/分类/源管理器均已逐项实测。",
   "isForce": false
 }
