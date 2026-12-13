@@ -1,7 +1,7 @@
 {
-  "versionCode": 724,
-  "versionName": "2.9.724",
-  "apkUrl": "https://gh-proxy.com/raw.githubusercontent.com/ipiptv/iptv-update/main/update/tv-mini2/tv-mini2-2.9.724.apk",
-  "note": "724：修复按设置键闪退（线路列表为空时崩溃）；线路自动优选与坏线记忆保留；换源期间底栏常显、源序号实时、确认键回定位保留",
+  "versionCode": 726,
+  "versionName": "2.9.726",
+  "apkUrl": "https://gh-proxy.com/raw.githubusercontent.com/ipiptv/iptv-update/main/update/tv-mini2/tv-mini2-2.9.726.apk",
+  "note": "726：修复全屏快速连按/长按上下键导致画面失控翻滚直至卡死——换台改为停手后合并只播一次，长按重复事件忽略；扫码地址优先无线网卡并支持更多网段",
   "isForce": false
 }
