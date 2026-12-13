@@ -1,7 +1,7 @@
 {
-  "versionCode": 726,
-  "versionName": "2.9.726",
-  "apkUrl": "https://gh-proxy.com/raw.githubusercontent.com/ipiptv/iptv-update/main/update/tv-mini2/tv-mini2-2.9.726.apk",
-  "note": "726：修复全屏快速连按/长按上下键导致画面失控翻滚直至卡死——换台改为停手后合并只播一次，长按重复事件忽略；扫码地址优先无线网卡并支持更多网段",
+  "versionCode": 727,
+  "versionName": "2.9.727",
+  "apkUrl": "https://gh-proxy.com/raw.githubusercontent.com/ipiptv/iptv-update/main/update/tv-mini2/tv-mini2-2.9.727.apk",
+  "note": "727：修复手动选择线路被自动规则跳过的问题——在设置里手动指定的线路现在永远优先起播，只有它播不出来才自动兜底，兜底成功后自动作废该指定，不再反复卡在坏线上",
   "isForce": false
 }
