@@ -1,7 +1,7 @@
 {
-  "versionCode": 723,
-  "versionName": "2.9.723",
-  "apkUrl": "https://gh-proxy.com/raw.githubusercontent.com/ipiptv/iptv-update/main/update/tv-mini2/tv-mini2-2.9.723.apk",
-  "note": "723：线路自动按稳定性优选（起播快、不失败的线优先，坏线记住下次直接跳过）；设置-线路选择显示每条线的起播耗时/连不上；换源期间底栏常显，失败 3 秒后收起",
+  "versionCode": 724,
+  "versionName": "2.9.724",
+  "apkUrl": "https://gh-proxy.com/raw.githubusercontent.com/ipiptv/iptv-update/main/update/tv-mini2/tv-mini2-2.9.724.apk",
+  "note": "724：修复按设置键闪退（线路列表为空时崩溃）；线路自动优选与坏线记忆保留；换源期间底栏常显、源序号实时、确认键回定位保留",
   "isForce": false
 }
