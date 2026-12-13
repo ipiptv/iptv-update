@@ -1,7 +1,7 @@
 {
-  "versionCode": 721,
-  "versionName": "2.9.721",
-  "apkUrl": "https://gh-proxy.com/raw.githubusercontent.com/ipiptv/iptv-update/main/update/tv-mini2/tv-mini2-2.9.721.apk",
-  "note": "修复换台失效：\n1 修复换台后画面停在上一台、根本没起播的问题；\n2 原因是换台时被强制走多线程测速选源，异步链路卡住就不起播，现已改为按键直接播放；\n3 移除了播放内核残留的坏源记忆，坏源不会再连带影响其它台。",
+  "versionCode": 722,
+  "versionName": "2.9.722",
+  "apkUrl": "https://gh-proxy.com/raw.githubusercontent.com/ipiptv/iptv-update/main/update/tv-mini2/tv-mini2-2.9.722.apk",
+  "note": "1) 自动换源期间底部信息栏持续显示，播放成功后再收；2) 当前源序号实时刷新；3) 新增线路记忆，优先使用能正常播放的线路；4) 全屏按确认键回列表定位到当前频道。",
   "isForce": false
 }
