@@ -1,7 +1,7 @@
 {
-  "versionCode": 728,
-  "versionName": "2.9.728",
-  "apkUrl": "https://gh-proxy.com/raw.githubusercontent.com/ipiptv/iptv-update/main/update/tv-mini2/tv-mini2-2.9.728.apk",
-  "note": "728：修复全屏按确认键打开频道列表时定位错台的问题——第一次按确认键就定格在正在播放的频道上，不再跳到别的分组（如卫视频道/山东卫视）；分组名对不上时也能按频道本身找到位置",
+  "versionCode": 729,
+  "versionName": "2.9.729",
+  "apkUrl": "https://gh-proxy.com/raw.githubusercontent.com/ipiptv/iptv-update/main/update/tv-mini2/tv-mini2-2.9.729.apk",
+  "note": "729：修复同时启用多个源时台标全部消失的问题——同一个台优先用已经下载成功过的图标，后加的源不会再把原有台标顶成空；内置台标表只补缺不再覆盖；台标表不再整体清空重建，某个源格式异常也不会把所有台标清掉",
   "isForce": false
 }
