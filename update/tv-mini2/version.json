@@ -1,7 +1,7 @@
 {
-  "versionCode": 727,
-  "versionName": "2.9.727",
-  "apkUrl": "https://gh-proxy.com/raw.githubusercontent.com/ipiptv/iptv-update/main/update/tv-mini2/tv-mini2-2.9.727.apk",
-  "note": "727：修复手动选择线路被自动规则跳过的问题——在设置里手动指定的线路现在永远优先起播，只有它播不出来才自动兜底，兜底成功后自动作废该指定，不再反复卡在坏线上",
+  "versionCode": 728,
+  "versionName": "2.9.728",
+  "apkUrl": "https://gh-proxy.com/raw.githubusercontent.com/ipiptv/iptv-update/main/update/tv-mini2/tv-mini2-2.9.728.apk",
+  "note": "728：修复全屏按确认键打开频道列表时定位错台的问题——第一次按确认键就定格在正在播放的频道上，不再跳到别的分组（如卫视频道/山东卫视）；分组名对不上时也能按频道本身找到位置",
   "isForce": false
 }
