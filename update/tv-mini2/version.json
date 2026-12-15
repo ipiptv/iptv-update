@@ -1,7 +1,7 @@
 {
-  "versionCode": 729,
-  "versionName": "2.9.729",
-  "apkUrl": "https://gh-proxy.com/raw.githubusercontent.com/ipiptv/iptv-update/main/update/tv-mini2/tv-mini2-2.9.729.apk",
-  "note": "729：修复同时启用多个源时台标全部消失的问题——同一个台优先用已经下载成功过的图标，后加的源不会再把原有台标顶成空；内置台标表只补缺不再覆盖；台标表不再整体清空重建，某个源格式异常也不会把所有台标清掉",
+  "versionCode": 3000,
+  "versionName": "3.0.0",
+  "apkUrl": "https://gh-proxy.com/raw.githubusercontent.com/ipiptv/iptv-update/main/update/tv-mini2/tv-mini2-3.0.0.apk",
+  "note": "3.0.0：新增线路两级筛选——切台后先扫一遍这个台的所有线路看画质，再从高清线路里挑最多 10 条测速，排在后面的高清线不再被漏掉；保流畅的前提下画质优先（4K→1080P→720P）；线路优选开关移到线路选择列表顶部，默认开启；自动换线全程静默，只在底部信息栏提示；单线路频道不再自动换线",
   "isForce": false
 }
