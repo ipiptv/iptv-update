@@ -1,7 +1,7 @@
 {
-  "versionCode": 3000,
-  "versionName": "3.0.0",
-  "apkUrl": "https://gh-proxy.com/raw.githubusercontent.com/ipiptv/iptv-update/main/update/tv-mini2/tv-mini2-3.0.0.apk",
-  "note": "3.0.0：新增线路两级筛选——切台后先扫一遍这个台的所有线路看画质，再从高清线路里挑最多 10 条测速，排在后面的高清线不再被漏掉；保流畅的前提下画质优先（4K→1080P→720P）；线路优选开关移到线路选择列表顶部，默认开启；自动换线全程静默，只在底部信息栏提示；单线路频道不再自动换线",
+  "versionCode": 3001,
+  "versionName": "3.0.1",
+  "apkUrl": "https://gh-proxy.com/raw.githubusercontent.com/ipiptv/iptv-update/main/update/tv-mini2/tv-mini2-3.0.1.apk",
+  "note": "3.0.1：修“一卡一卡却不换线”——以前只认彻底卡死（单次缓冲≥4秒 / 60秒累计≥8秒 / 画面12秒不动），轻微持续卡顿永远够不着阈值；现在加两条判定：20秒内画面只推进不到85%、连续两轮就换线；60秒内反复缓冲超过4次也换线；被换走的线路拉黑5分钟，避免测速分高又被选回来来回跳；每次换台重新给一次自动换线机会",
   "isForce": false
 }
