@@ -1,7 +1,7 @@
 {
-  "versionCode": 3001,
-  "versionName": "3.0.1",
-  "apkUrl": "https://gh-proxy.com/raw.githubusercontent.com/ipiptv/iptv-update/main/update/tv-mini2/tv-mini2-3.0.1.apk",
-  "note": "3.0.1：修“一卡一卡却不换线”——以前只认彻底卡死（单次缓冲≥4秒 / 60秒累计≥8秒 / 画面12秒不动），轻微持续卡顿永远够不着阈值；现在加两条判定：20秒内画面只推进不到85%、连续两轮就换线；60秒内反复缓冲超过4次也换线；被换走的线路拉黑5分钟，避免测速分高又被选回来来回跳；每次换台重新给一次自动换线机会",
+  "versionCode": 3004,
+  "versionName": "3.0.4",
+  "apkUrl": "https://gh-proxy.com/raw.githubusercontent.com/ipiptv/iptv-update/main/update/tv-mini2/tv-mini2-3.0.4.apk",
+  "note": "3.0.4：1.修“添源时填了 UA 却不生效”——按线路取 UA 的判断写反，每次都回退成空值、按默认 UA 走，所以只能播测试卡；现在直接按源 ID 读配置，qqlive 等 UA 真正生效；2.源管理器可用左右方向键调整源顺序（左=上移、右=下移），顺序即时保存生效；3.多个源同时启用时不再合并去重，各源各自独立成线路",
   "isForce": false
 }
