@@ -1,1 +1,1 @@
-{"versionCode": 3008, "versionName": "3.0.8", "apkUrl": "https://gh-proxy.com/raw.githubusercontent.com/ipiptv/iptv-update/main/update/tv-mini2/tv-mini2-3.0.8.apk", "note": "1. 修选台弹回第一个频道：AV3A 起播后不再触发频道列表重新解析；2. 保留画面修复（等画面就绪再渲染）；3. 其他台逻辑与 3.0.5 一致", "isForce": false}
+{"versionCode": 3010, "versionName": "3.1.0", "apkUrl": "https://gh-proxy.com/raw.githubusercontent.com/ipiptv/iptv-update/main/update/tv-mini2/tv-mini2-3.1.0.apk", "note": "1. AV3A 台改用独立画面层，不再占用普通播放器的画面，切回普通台不会再黑屏/超时；2. 切台不再销毁内核，改为复用，避免卡死回跳第一频道；3. 修 AV3A 台选台弹回第一个频道", "isForce": false}
