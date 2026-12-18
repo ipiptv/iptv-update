@@ -2,7 +2,7 @@
   "versionCode": 3043,
   "versionName": "3.4.3",
   "apkUrl": "https://gh-proxy.com/raw.githubusercontent.com/ipiptv/iptv-update/main/update/tv-mini2/tv-mini2-3.4.3.apk",
-  "note": "3.4.2：所有源 UA 留空时统一使用 qqlive（手动填写仍优先）；沿用 3.4.1 的收藏修复、分组边界修复、分组栏一屏显示",
+  "note": "3.4.3：修掉“在 AV3A 分组选台就跳回第一个分组、之后按键全失效”的老毛病；打开面板时“我的收藏”不再被挤出屏幕；ijk 起播改到后台线程；ijk 画面不再盖住频道面板",
   "isForce": true,
   "desc": "修复：AV3A 分组选台会跳回第一个分组、按键失效；打开面板看不到“我的收藏”；分组栏一屏显示全部分组；ijk 起播移到后台线程；ijk 画面不再盖住面板"
 }
