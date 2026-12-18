@@ -1,1 +1,1 @@
-{"versionCode": 3006, "versionName": "3.0.6", "apkUrl": "https://gh-proxy.com/raw.githubusercontent.com/ipiptv/iptv-update/main/update/tv-mini2/tv-mini2-3.0.6.apk", "note": "1. 新增 AV3A（AVS3-P3）音频解码内核，AV3A频道分组的台改用该内核播放；2. 其他台播放逻辑完全不变；3. 新内核加载失败会自动回退，不会崩", "isForce": false}
+{"versionCode": 3007, "versionName": "3.0.7", "apkUrl": "https://gh-proxy.com/raw.githubusercontent.com/ipiptv/iptv-update/main/update/tv-mini2/tv-mini2-3.0.7.apk", "note": "1. 修复 AV3A 台有声音没画面（等画面就绪再挂渲染）；2. 修复换台串台/跳回第一个频道（起播后正确清除超时监控，切台先彻底释放内核）；3. 其他台播放逻辑与 3.0.5 完全一致", "isForce": false}
