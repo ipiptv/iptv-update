@@ -1,1 +1,1 @@
-{"versionCode": 3030, "versionName": "3.3.0", "apkUrl": "https://gh-proxy.com/raw.githubusercontent.com/ipiptv/iptv-update/main/update/tv-mini2/tv-mini2-3.3.0.apk", "note": "选台判断改为按面板实际显示状态（不再依赖易被污染的状态值）；按 OK 时屏幕显示状态码便于定位", "isForce": false}
+{"versionCode": 3040, "versionName": "3.4.0", "apkUrl": "https://gh-proxy.com/raw.githubusercontent.com/ipiptv/iptv-update/main/update/tv-mini2/tv-mini2-3.4.0.apk", "note": "修复选台后跳回第一个频道：分组列表到底不再绕回顶部，AV3A频道分组内可正常选台；回退上一版导致列表打不开的问题", "isForce": false}
