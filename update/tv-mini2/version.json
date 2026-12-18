@@ -1,1 +1,1 @@
-{"versionCode": 3011, "versionName": "3.1.1", "apkUrl": "https://gh-proxy.com/raw.githubusercontent.com/ipiptv/iptv-update/main/update/tv-mini2/tv-mini2-3.1.1.apk", "note": "1. 切台时对解码内核的任何操作都加了异常隔离，内核出错不会再打断选台；2. AV3A 独立画面层 + 内核复用；3. 选台不再触发列表重新解析", "isForce": false}
+{"versionCode": 3020, "versionName": "3.2.0", "apkUrl": "https://gh-proxy.com/raw.githubusercontent.com/ipiptv/iptv-update/main/update/tv-mini2/tv-mini2-3.2.0.apk", "note": "修复选台后光标弹回第一项、选台无效的问题（面板打开时按 OK 不再重复打开面板）；AV3A 解码内核异常隔离", "isForce": false}
