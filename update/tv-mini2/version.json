@@ -1,1 +1,1 @@
-{"versionCode": 3005, "versionName": "3.0.5", "apkUrl": "https://gh-proxy.com/raw.githubusercontent.com/ipiptv/iptv-update/main/update/tv-mini2/tv-mini2-3.0.5.apk", "note": "1. 设置-分类设置里可用左右键调整分组顺序，面板与频道列表同步；2. 修复部分源填写 UA 后仍走默认 UA 的问题；3. 源管理器左右键调序优化", "isForce": false}
+{"versionCode": 3006, "versionName": "3.0.6", "apkUrl": "https://gh-proxy.com/raw.githubusercontent.com/ipiptv/iptv-update/main/update/tv-mini2/tv-mini2-3.0.6.apk", "note": "1. 新增 AV3A（AVS3-P3）音频解码内核，AV3A频道分组的台改用该内核播放；2. 其他台播放逻辑完全不变；3. 新内核加载失败会自动回退，不会崩", "isForce": false}
