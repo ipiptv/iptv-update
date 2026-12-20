@@ -1,8 +1,8 @@
 {
-  "versionCode": 3045,
-  "versionName": "3.4.5",
-  "apkUrl": "https://gh-proxy.com/raw.githubusercontent.com/ipiptv/iptv-update/main/update/tv-mini2/tv-mini2-3.4.5.apk",
-  "note": "3.4.5：分组栏行高改为按屏幕高度自适应（屏高×5/54），任何分辨率/密度下都固定一屏 9 行；1080p@320dpi 盒子观感与 3.4.4 完全一致，高分辨率电视不再一屏挤 14 行",
+  "versionCode": 3046,
+  "versionName": "3.4.6",
+  "apkUrl": "https://gh-proxy.com/raw.githubusercontent.com/ipiptv/iptv-update/main/update/tv-mini2/tv-mini2-3.4.6.apk",
+  "note": "3.4.6：①分组栏每项固定 120dp 等宽、字号测量前复位，修掉电视上分组名字体来回跳（低密度设备文字卡在临界宽度反复缩放）②检测更新下载中断后自动重试 3 次，读超时 30s→60s，失败提示停留 10 秒不再一闪而过",
   "isForce": true,
-  "desc": "分组栏一屏固定 9 行，适配不同电视密度"
+  "desc": "修分组栏字体抖动；更新下载失败自动重试 3 次"
 }
