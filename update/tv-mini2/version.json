@@ -1,8 +1,8 @@
 {
-  "versionCode": 3044,
-  "versionName": "3.4.4",
-  "apkUrl": "https://gh-proxy.com/raw.githubusercontent.com/ipiptv/iptv-update/main/update/tv-mini2/tv-mini2-3.4.4.apk",
-  "note": "3.4.4：修掉同时启用两个以上直播源时只有第一个源能加载、另一个源完全不出频道的问题；左侧分组栏行高还原到 3.4.2 的 50dp 观感",
+  "versionCode": 3045,
+  "versionName": "3.4.5",
+  "apkUrl": "https://gh-proxy.com/raw.githubusercontent.com/ipiptv/iptv-update/main/update/tv-mini2/tv-mini2-3.4.5.apk",
+  "note": "3.4.5：分组栏行高改为按屏幕高度自适应（屏高×5/54），任何分辨率/密度下都固定一屏 9 行；1080p@320dpi 盒子观感与 3.4.4 完全一致，高分辨率电视不再一屏挤 14 行",
   "isForce": true,
-  "desc": "修复多源只能显示一个源；分组栏行高还原"
+  "desc": "分组栏一屏固定 9 行，适配不同电视密度"
 }
