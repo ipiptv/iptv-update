@@ -1,8 +1,8 @@
 {
-  "versionCode": 3043,
-  "versionName": "3.4.3",
-  "apkUrl": "https://gh-proxy.com/raw.githubusercontent.com/ipiptv/iptv-update/main/update/tv-mini2/tv-mini2-3.4.3.apk",
-  "note": "3.4.3：修掉“在 AV3A 分组选台就跳回第一个分组、之后按键全失效”的老毛病；打开面板时“我的收藏”不再被挤出屏幕；ijk 起播改到后台线程；ijk 画面不再盖住频道面板",
+  "versionCode": 3044,
+  "versionName": "3.4.4",
+  "apkUrl": "https://gh-proxy.com/raw.githubusercontent.com/ipiptv/iptv-update/main/update/tv-mini2/tv-mini2-3.4.4.apk",
+  "note": "3.4.4：修掉同时启用两个以上直播源时只有第一个源能加载、另一个源完全不出频道的问题；左侧分组栏行高还原到 3.4.2 的 50dp 观感",
   "isForce": true,
-  "desc": "修复：AV3A 分组选台会跳回第一个分组、按键失效；打开面板看不到“我的收藏”；分组栏一屏显示全部分组；ijk 起播移到后台线程；ijk 画面不再盖住面板"
+  "desc": "修复多源只能显示一个源；分组栏行高还原"
 }
