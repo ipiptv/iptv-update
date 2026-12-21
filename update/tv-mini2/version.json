@@ -1,8 +1,8 @@
 {
-  "versionCode": 3054,
-  "versionName": "3.5.4",
-  "apkUrl": "https://gh-proxy.com/raw.githubusercontent.com/ipiptv/iptv-update/main/update/tv-mini2/tv-mini2-3.5.4.apk",
-  "note": "3.5.4：修三个问题——① 默认源（酒店央视）在盒子上没声音：这些线路今天把音频换成了MP2，盒子芯片没MP2解码器，改成软解后有声了；② 换台后黑屏（只出声没画面）：每换一次台都重建视频层并重新绑定；③ 面板状态残留导致按OK打不开频道列表：换台时强制复位面板状态。实测：CCTV1~CCTV8 连续换台，画面正常、audio_flinger 显示音频在往 HDMI 推（Standby: no）",
+  "versionCode": 3068,
+  "versionName": "3.6.8",
+  "apkUrl": "https://gh-proxy.com/raw.githubusercontent.com/ipiptv/iptv-update/main/update/tv-mini2/tv-mini2-3.6.8.apk",
+  "note": "修复面板选台不播放：按键焦点、超时过短、盒子硬解黑屏",
   "isForce": true,
   "desc": "默认源有声+换台黑屏+面板卡死"
 }
