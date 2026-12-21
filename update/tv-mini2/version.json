@@ -1,8 +1,8 @@
 {
-  "versionCode": 3048,
-  "versionName": "3.4.8",
-  "apkUrl": "https://gh-proxy.com/raw.githubusercontent.com/ipiptv/iptv-update/main/update/tv-mini2/tv-mini2-3.4.8.apk",
-  "note": "3.4.8：①左侧分组栏“我的收藏”不再自动加爱心前缀，显示为纯文字（源自带的💗❤️分组名保留原样）②检测更新的下载进度条改为跑满 100% 才收尾；下载过程中面板不再 3 秒自动消失（原来一弹出就开始倒计时，下载稍慢就看不见进度）③安装前检查“安装未知应用”权限，未授权时直接跳到授权页；安装器启动失败会提示，不再静默无反应",
+  "versionCode": 3049,
+  "versionName": "3.4.9",
+  "apkUrl": "https://gh-proxy.com/raw.githubusercontent.com/ipiptv/iptv-update/main/update/tv-mini2/tv-mini2-3.4.9.apk",
+  "note": "3.4.9：播不出来的台不再一直转圈卡住——线路全试完后自动跳到下一个频道继续找能播的（连续失败到上限才会提示）；实测：把某源IP屏蔽后换台，约15秒内自动跳过坏台落到能播的频道并稳定播放。另外提示：设置里“超时换源”默认8秒，调到5秒可让失败更快暴露、跳台更快",
   "isForce": true,
-  "desc": "去收藏爱心；下载进度跑满；修不弹安装窗"
+  "desc": "播不出来自动跳下一个频道"
 }
