@@ -4,5 +4,5 @@
  "apkUrl": "https://gh-proxy.com/raw.githubusercontent.com/ipiptv/iptv-update/main/update/tv-mini2/tv-mini2-3.7.2.apk",
  "note": "3.7.2：修复二级菜单选频道按OK不播放；长按OK收藏频道恢复",
  "isForce": true,
- "desc": "默认源有声+换台黑屏+面板卡死"
+ "desc": "面板里选频道按OK直接播放；长按OK收藏频道"
 }
