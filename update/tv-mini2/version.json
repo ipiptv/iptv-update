@@ -1,8 +1,8 @@
 {
-  "versionCode": 3047,
-  "versionName": "3.4.7",
-  "apkUrl": "https://gh-proxy.com/raw.githubusercontent.com/ipiptv/iptv-update/main/update/tv-mini2/tv-mini2-3.4.7.apk",
-  "note": "3.4.7：彻底去掉分组栏的自适应缩字号（原来每绑定一次先复位大字号再缩小，同一帧两次改字号＝视觉上放大缩小闪一下，电视低密度下触发最明显）。改为分组项固定 130dp 宽 + 恒定 18sp 字号，emoji+4 个汉字在 240dpi/320dpi 都放得下，不再缩放、不再跳动",
+  "versionCode": 3048,
+  "versionName": "3.4.8",
+  "apkUrl": "https://gh-proxy.com/raw.githubusercontent.com/ipiptv/iptv-update/main/update/tv-mini2/tv-mini2-3.4.8.apk",
+  "note": "3.4.8：①左侧分组栏“我的收藏”不再自动加爱心前缀，显示为纯文字（源自带的💗❤️分组名保留原样）②检测更新的下载进度条改为跑满 100% 才收尾；下载过程中面板不再 3 秒自动消失（原来一弹出就开始倒计时，下载稍慢就看不见进度）③安装前检查“安装未知应用”权限，未授权时直接跳到授权页；安装器启动失败会提示，不再静默无反应",
   "isForce": true,
-  "desc": "修我的收藏/分组名切换时放大缩小闪烁"
+  "desc": "去收藏爱心；下载进度跑满；修不弹安装窗"
 }
