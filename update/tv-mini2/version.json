@@ -1,8 +1,8 @@
 {
-  "versionCode": 3049,
-  "versionName": "3.4.9",
-  "apkUrl": "https://gh-proxy.com/raw.githubusercontent.com/ipiptv/iptv-update/main/update/tv-mini2/tv-mini2-3.4.9.apk",
-  "note": "3.4.9：播不出来的台不再一直转圈卡住——线路全试完后自动跳到下一个频道继续找能播的（连续失败到上限才会提示）；实测：把某源IP屏蔽后换台，约15秒内自动跳过坏台落到能播的频道并稳定播放。另外提示：设置里“超时换源”默认8秒，调到5秒可让失败更快暴露、跳台更快",
+  "versionCode": 3054,
+  "versionName": "3.5.4",
+  "apkUrl": "https://gh-proxy.com/raw.githubusercontent.com/ipiptv/iptv-update/main/update/tv-mini2/tv-mini2-3.5.4.apk",
+  "note": "3.5.4：修三个问题——① 默认源（酒店央视）在盒子上没声音：这些线路今天把音频换成了MP2，盒子芯片没MP2解码器，改成软解后有声了；② 换台后黑屏（只出声没画面）：每换一次台都重建视频层并重新绑定；③ 面板状态残留导致按OK打不开频道列表：换台时强制复位面板状态。实测：CCTV1~CCTV8 连续换台，画面正常、audio_flinger 显示音频在往 HDMI 推（Standby: no）",
   "isForce": true,
-  "desc": "播不出来自动跳下一个频道"
+  "desc": "默认源有声+换台黑屏+面板卡死"
 }
