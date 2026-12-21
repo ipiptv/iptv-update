@@ -1,8 +1,8 @@
 {
-  "versionCode": 3046,
-  "versionName": "3.4.6",
-  "apkUrl": "https://gh-proxy.com/raw.githubusercontent.com/ipiptv/iptv-update/main/update/tv-mini2/tv-mini2-3.4.6.apk",
-  "note": "3.4.6：①分组栏每项固定 120dp 等宽、字号测量前复位，修掉电视上分组名字体来回跳（低密度设备文字卡在临界宽度反复缩放）②检测更新下载中断后自动重试 3 次，读超时 30s→60s，失败提示停留 10 秒不再一闪而过",
+  "versionCode": 3047,
+  "versionName": "3.4.7",
+  "apkUrl": "https://gh-proxy.com/raw.githubusercontent.com/ipiptv/iptv-update/main/update/tv-mini2/tv-mini2-3.4.7.apk",
+  "note": "3.4.7：彻底去掉分组栏的自适应缩字号（原来每绑定一次先复位大字号再缩小，同一帧两次改字号＝视觉上放大缩小闪一下，电视低密度下触发最明显）。改为分组项固定 130dp 宽 + 恒定 18sp 字号，emoji+4 个汉字在 240dpi/320dpi 都放得下，不再缩放、不再跳动",
   "isForce": true,
-  "desc": "修分组栏字体抖动；更新下载失败自动重试 3 次"
+  "desc": "修我的收藏/分组名切换时放大缩小闪烁"
 }
