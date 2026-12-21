@@ -1,8 +1,8 @@
 {
- "versionCode": 3072,
- "versionName": "3.7.2",
- "apkUrl": "https://gh-proxy.com/raw.githubusercontent.com/ipiptv/iptv-update/main/update/tv-mini2/tv-mini2-3.7.2.apk",
- "note": "3.7.2：修复二级菜单选频道按OK不播放；长按OK收藏频道恢复",
+ "versionCode": 3077,
+ "versionName": "3.7.7",
+ "apkUrl": "https://gh-proxy.com/raw.githubusercontent.com/ipiptv/iptv-update/main/update/tv-mini2/tv-mini2-3.7.7.apk",
+ "note": "3.7.7：我的收藏固定在左侧分组第一位；面板选台与长按收藏正常",
  "isForce": true,
- "desc": "面板里选频道按OK直接播放；长按OK收藏频道"
+ "desc": "我的收藏回到分组栏第一位；短按选台、长按收藏"
 }
